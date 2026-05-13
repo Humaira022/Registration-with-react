@@ -1,0 +1,27 @@
+.container{
+    width: 320px;
+    background: white;
+    padding: 30px;
+    margin: 100px auto;
+    border-radius: 10px;
+    text-align: center;
+}
+
+input{
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button{
+    width: 95%;
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.message{
+    color: red;
+}
